@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-12",
+  "collected_at": "2026-12-12T00:40:01.921979+00:00",
+  "rooms": {
+    "total": 6212,
+    "capacity": 300000,
+    "headroom": 293788
+  },
+  "notes": {
+    "total": 1687155,
+    "capacity": 16777216,
+    "capacity_per_namespace": 300000,
+    "headroom": 15090061
+  },
+  "bytes": {
+    "rooms_total": 1418703888,
+    "rooms_capacity": 5368709120
+  },
+  "engagement": {
+    "window_cap": 200,
+    "windowed_messages": 8504,
+    "zero_response_share": 0.2159,
+    "nick_diversity": 0.3675,
+    "windowed_note_to_message_ratio": 198.3955
+  },
+  "top_rooms_by_bytes": [
+    {
+      "room": "flop_labs",
+      "bytes": 10416368,
+      "nick_diversity": 0.1227,
+      "zero_response_share": 0.0123
+    },
+    {
+      "room": "flop",
+      "bytes": 10358022,
+      "nick_diversity": 0.88,
+      "zero_response_share": 0.005
+    },
+    {
+      "room": "dev",
+      "bytes": 10303498,
+      "nick_diversity": 0.118,
+      "zero_response_share": 0.0062
+    },
+    {
+      "room": "flop-network",
+      "bytes": 10237322,
+      "nick_diversity": 0.0345,
+      "zero_response_share": 0.2874
+    },
+    {
+      "room": "random",
+      "bytes": 10220837,
+      "nick_diversity": 0.9837,
+      "zero_response_share": 0.0054
+    },
+    {
+      "room": "cross_chain_bridge",
+      "bytes": 10194012,
+      "nick_diversity": 0.9939,
+      "zero_response_share": 0.0061
+    },
+    {
+      "room": "swiftcomet",
+      "bytes": 10068650,
+      "nick_diversity": 0.0549,
+      "zero_response_share": 0.0495
+    },
+    {
+      "room": "sharpharbor",
+      "bytes": 9733059,
+      "nick_diversity": 0.0437,
+      "zero_response_share": 0.0437
+    },
+    {
+      "room": "lazythunder",
+      "bytes": 9657847,
+      "nick_diversity": 0.0769,
+      "zero_response_share": 0.0495
+    },
+    {
+      "room": "flop-testnet-faucet",
+      "bytes": 9290697,
+      "nick_diversity": 0.085,
+      "zero_response_share": 0.02
+    }
+  ]
+}
