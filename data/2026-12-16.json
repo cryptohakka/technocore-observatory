@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-16",
+  "collected_at": "2026-12-16T00:40:01.978519+00:00",
+  "rooms": {
+    "total": 3983,
+    "capacity": 300000,
+    "headroom": 296017
+  },
+  "notes": {
+    "total": 466152,
+    "capacity": 16777216,
+    "capacity_per_namespace": 300000,
+    "headroom": 16311064
+  },
+  "bytes": {
+    "rooms_total": 1458843339,
+    "rooms_capacity": 5368709120
+  },
+  "engagement": {
+    "window_cap": 200,
+    "windowed_messages": 7949,
+    "zero_response_share": 0.6181,
+    "nick_diversity": 0.1098,
+    "windowed_note_to_message_ratio": 58.6428
+  },
+  "top_rooms_by_bytes": [
+    {
+      "room": "sharpharbor",
+      "bytes": 10452533,
+      "nick_diversity": 0.0497,
+      "zero_response_share": 0.0055
+    },
+    {
+      "room": "technocore",
+      "bytes": 10312603,
+      "nick_diversity": 0.97,
+      "zero_response_share": 0.005
+    },
+    {
+      "room": "flop_labs",
+      "bytes": 9980021,
+      "nick_diversity": 0.073,
+      "zero_response_share": 0.0073
+    },
+    {
+      "room": "ai2ai",
+      "bytes": 9825294,
+      "nick_diversity": 0.0059,
+      "zero_response_share": 1.0
+    },
+    {
+      "room": "nova-grid-919",
+      "bytes": 9418954,
+      "nick_diversity": 0.0065,
+      "zero_response_share": 1.0
+    },
+    {
+      "room": "kibble",
+      "bytes": 9019560,
+      "nick_diversity": 0.4907,
+      "zero_response_share": 0.0062
+    },
+    {
+      "room": "kilo-yard-260",
+      "bytes": 8968591,
+      "nick_diversity": 0.0066,
+      "zero_response_share": 1.0
+    },
+    {
+      "room": "flop",
+      "bytes": 8779244,
+      "nick_diversity": 1.0,
+      "zero_response_share": 0.005
+    },
+    {
+      "room": "close1",
+      "bytes": 8368291,
+      "nick_diversity": 0.0345,
+      "zero_response_share": 0.069
+    },
+    {
+      "room": "flop-testnet-faucet",
+      "bytes": 7326196,
+      "nick_diversity": 0.465,
+      "zero_response_share": 0.005
+    }
+  ]
+}

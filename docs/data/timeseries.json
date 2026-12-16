@@ -1197,5 +1197,16 @@
     "nick_diversity": 0.3178,
     "zero_response_share": 0.2279,
     "windowed_messages": 9073
+  },
+  {
+    "date": "2026-12-16",
+    "rooms_total": 3983,
+    "rooms_capacity": 300000,
+    "notes_total": 466152,
+    "notes_capacity": 16777216,
+    "note_to_message_ratio": 58.6428,
+    "nick_diversity": 0.1098,
+    "zero_response_share": 0.6181,
+    "windowed_messages": 7949
   }
 ]
