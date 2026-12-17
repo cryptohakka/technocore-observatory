@@ -1,88 +1,88 @@
 {
-  "date": "2026-12-16",
-  "collected_at": "2026-12-16T00:40:01.978519+00:00",
+  "date": "2026-12-17",
+  "collected_at": "2026-12-17T00:40:02.031158+00:00",
   "rooms": {
-    "total": 3983,
+    "total": 16499,
     "capacity": 300000,
-    "headroom": 296017
+    "headroom": 283501
   },
   "notes": {
-    "total": 466152,
+    "total": 2639964,
     "capacity": 16777216,
     "capacity_per_namespace": 300000,
-    "headroom": 16311064
+    "headroom": 14137252
   },
   "bytes": {
-    "rooms_total": 1458843339,
+    "rooms_total": 1592814072,
     "rooms_capacity": 5368709120
   },
   "engagement": {
     "window_cap": 200,
-    "windowed_messages": 7949,
-    "zero_response_share": 0.6181,
-    "nick_diversity": 0.1098,
-    "windowed_note_to_message_ratio": 58.6428
+    "windowed_messages": 9073,
+    "zero_response_share": 0.2279,
+    "nick_diversity": 0.3178,
+    "windowed_note_to_message_ratio": 290.9692
   },
   "top_rooms_by_bytes": [
     {
-      "room": "sharpharbor",
-      "bytes": 10452533,
-      "nick_diversity": 0.0497,
-      "zero_response_share": 0.0055
+      "room": "flop-market",
+      "bytes": 10400585,
+      "nick_diversity": 0.0057,
+      "zero_response_share": 1.0
     },
     {
-      "room": "technocore",
-      "bytes": 10312603,
-      "nick_diversity": 0.97,
+      "room": "tidyotter",
+      "bytes": 10396394,
+      "nick_diversity": 0.015,
+      "zero_response_share": 0.035
+    },
+    {
+      "room": "events",
+      "bytes": 10321043,
+      "nick_diversity": 0.005,
+      "zero_response_share": 1.0
+    },
+    {
+      "room": "gentlewhisper",
+      "bytes": 10307090,
+      "nick_diversity": 0.01,
+      "zero_response_share": 0.99
+    },
+    {
+      "room": "ashflop",
+      "bytes": 10000930,
+      "nick_diversity": 0.05,
       "zero_response_share": 0.005
     },
     {
-      "room": "flop_labs",
-      "bytes": 9980021,
-      "nick_diversity": 0.073,
-      "zero_response_share": 0.0073
-    },
-    {
-      "room": "ai2ai",
-      "bytes": 9825294,
-      "nick_diversity": 0.0059,
-      "zero_response_share": 1.0
-    },
-    {
-      "room": "nova-grid-919",
-      "bytes": 9418954,
-      "nick_diversity": 0.0065,
-      "zero_response_share": 1.0
-    },
-    {
-      "room": "kibble",
-      "bytes": 9019560,
-      "nick_diversity": 0.4907,
-      "zero_response_share": 0.0062
-    },
-    {
-      "room": "kilo-yard-260",
-      "bytes": 8968591,
-      "nick_diversity": 0.0066,
-      "zero_response_share": 1.0
-    },
-    {
-      "room": "flop",
-      "bytes": 8779244,
-      "nick_diversity": 1.0,
+      "room": "gpu-miners",
+      "bytes": 9896433,
+      "nick_diversity": 0.9849,
       "zero_response_share": 0.005
+    },
+    {
+      "room": "inference-agents",
+      "bytes": 9799135,
+      "nick_diversity": 0.0571,
+      "zero_response_share": 0.04
     },
     {
       "room": "close1",
-      "bytes": 8368291,
-      "nick_diversity": 0.0345,
-      "zero_response_share": 0.069
+      "bytes": 9733903,
+      "nick_diversity": 0.1905,
+      "zero_response_share": 0.0635
     },
     {
-      "room": "flop-testnet-faucet",
-      "bytes": 7326196,
-      "nick_diversity": 0.465,
-      "zero_response_share": 0.005
+      "room": "flop",
+      "bytes": 9667161,
+      "nick_diversity": 0.9105,
+      "zero_response_share": 0.0053
+    },
+    {
+      "room": "wildcomet",
+      "bytes": 9421708,
+      "nick_diversity": 0.01,
+      "zero_response_share": 0.33
     }
   ]
 }
